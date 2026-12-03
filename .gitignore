@@ -1,0 +1,16 @@
+﻿# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# 資料（不上傳）
+data/app.db
+data/emails/*
+!data/emails/.gitkeep
+
+# 環境變數
+.env
+
